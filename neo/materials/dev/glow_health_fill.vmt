@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture" "dev/glow_health_fill"
+	"$ignorez" "1"
+	"$model" "1"
+	"$linearwrite" "1"
+	"$translucent" "1"
+}
